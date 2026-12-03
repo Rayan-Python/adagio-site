@@ -14,10 +14,10 @@
     // CloudKit JS web token: meant to sit in a public page; Apple only accepts it from the
     // allowed origin (https://www.adagiorunning.com) and it can only reach the signed-in
     // runner's own data.
-    apiToken: 'd9210ba16598dc37e2347672693e16a0a2bef89cb6e155b7c459e4125615f7f0',
-    // When Adagio 1.2 ships and the schema is deployed: set 'production' and use the
-    // Production token.
-    environment: 'development',
+    // Production token (adagio-site-web). Runs come from TestFlight and App Store builds;
+    // Xcode builds write to Development and don't show here.
+    apiToken: '38b3f9fb38f47fa186d732e834cda4eafeb493a0f3940e3912f9df7ad98153e8',
+    environment: 'production',
   };
   const S = window.AdagioStats;
   const C = window.AdagioCharts;
